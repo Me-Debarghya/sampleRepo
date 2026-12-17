@@ -1,0 +1,7 @@
+{
+  "name": "@devdootjs/sampleRepo",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./sampleFile.js",
+  "exports": "./sampleFile.js"
+}
